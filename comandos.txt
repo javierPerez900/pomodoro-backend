@@ -1,7 +1,0 @@
-npm init -y: para crear el package.json (archivo que describe el proyecto y sus dependencias)
-npm install express cors
-
-express: framework web de Node.js
-cors: permitirá que mi app en Next.js pueda hacer peticiones al backend.
-
-npm run dev: correr la apliación en modo desarrollador
