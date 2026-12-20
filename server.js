@@ -24,7 +24,7 @@ app.get("/api/health", (req, res) => {
 app.post("/api/pomodoro-ai", async (req, res) => {
   const { prompt } = req.body ?? {};
 
-  // Protege tu cuota: texto obligatorio y de tamaño razonable
+  // Texto obligatorio y de tamaño razonable
   if (typeof prompt !== "string" || !prompt.trim() || prompt.length > 500) {
     return res.status(400).json({ error: "Texto inválido." });
   }
