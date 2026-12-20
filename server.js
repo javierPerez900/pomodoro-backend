@@ -11,7 +11,7 @@ const groq = new Groq();
 
 const allowedOrigins = [
   "http://localhost:3000",
-  process.env.FRONTEND_URL, // dirección del frontend desplegado
+  process.env.FRONTEND_URL,
 ].filter(Boolean);
 
 app.use(cors({ origin: allowedOrigins }));
