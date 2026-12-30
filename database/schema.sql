@@ -97,7 +97,7 @@ END//
 
 DELIMITER ;
 
--- Usuario de la aplicación (cambia la contraseña; no la subas a Git)
+-- Usuario de la aplicacións
 
 CREATE USER IF NOT EXISTS 'pomodoro_app'@'localhost' IDENTIFIED BY 'cambia_esta_clave';
 GRANT SELECT, INSERT, UPDATE, DELETE, EXECUTE ON pomodoro_db.* TO 'pomodoro_app'@'localhost';

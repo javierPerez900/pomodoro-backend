@@ -2,7 +2,6 @@ import { Groq } from "groq-sdk";
 import { env } from "../config/env.js";
 import { POMODORO_SYSTEM_PROMPT } from "../prompts/pomodoroPrompt.js";
 
-// Si falta GROQ_API_KEY, el servidor falla al arrancar con un mensaje claro
 const groq = new Groq({ apiKey: env.groqApiKey });
 
 // Devuelve el texto JSON que genera la IA, o null si no hubo respuesta
