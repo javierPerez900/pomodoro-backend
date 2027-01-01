@@ -1,3 +1,4 @@
+import express from "express"; // para que vercel detecte que este archivo importó express y lo use para levantar el servidor, sino no lo hace
 import { createApp } from "./src/createApp.js";
 import { env } from "./src/config/env.js";
 
