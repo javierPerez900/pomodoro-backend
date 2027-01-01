@@ -15,7 +15,7 @@ export const pool = dbEnabled
       password,
       database: name,
       waitForConnections: true,
-      connectionLimit: 5,
+      connectionLimit: 2,
       decimalNumbers: true, // Hace que un DECIMAL llegue como número, no como texto
       dateStrings: true, // Hace que las fechas lleguen como "2026-12-21", no como objetos Date
       allowPublicKeyRetrieval: isLocalHost,
